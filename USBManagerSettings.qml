@@ -15,7 +15,7 @@ PluginSettings {
     }
 
     StyledText {
-        text: "Monitor USB drives, mount/unmount, format, and resize partitions. Open via: dms ipc call usbManager open"
+        text: "Monitor USB drives, mount/unmount, format, and resize partitions. Open via: hype ipc call usbManager open"
         font.pixelSize: Theme.fontSizeSmall
         color: Theme.surfaceVariantText
         width: parent.width
@@ -36,7 +36,7 @@ PluginSettings {
     }
 
     StyledText {
-        text: "• Open panel: dms ipc call usbManager open\n• Toggle: dms ipc call usbManager toggle\n• Add to launcher or keybind for quick access"
+        text: "• Open panel: hype ipc call usbManager open\n• Toggle: hype ipc call usbManager toggle\n• Add to launcher or keybind for quick access"
         font.pixelSize: Theme.fontSizeSmall
         color: Theme.surfaceVariantText
         width: parent.width

@@ -489,7 +489,7 @@ PluginComponent {
 
     function sendUsbNotification(title, message) {
         // Use DMS notifier because notify-send might not be installed.
-        Quickshell.execDetached(["dms", "notify", title, message, "--icon", "usb", "--app", "DankMaterialShell", "--timeout", "5000"]);
+        Quickshell.execDetached(["hype", "notify", title, message, "--icon", "usb", "--app", "DankMaterialShell", "--timeout", "5000"]);
     }
 
     function openInFileManager(mountpoint) {
@@ -507,7 +507,7 @@ PluginComponent {
 
     function revealWidget() {
         // Show the widget popout automatically on USB connect.
-        Quickshell.execDetached(["dms", "ipc", "widget", "reveal", "usbManager"]);
+        Quickshell.execDetached(["hype", "ipc", "widget", "reveal", "usbManager"]);
     }
 
     property var _devicePaths: []

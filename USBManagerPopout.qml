@@ -11,7 +11,7 @@ import qs.Services
 PopoutComponent {
     id: popoutRoot
     function sendUsbNotification(title, message) {
-        Quickshell.execDetached(["dms", "notify", title, message, "--icon", "usb", "--app", "DankMaterialShell", "--timeout", "5000"]);
+        Quickshell.execDetached(["hype", "notify", title, message, "--icon", "usb", "--app", "DankMaterialShell", "--timeout", "5000"]);
     }
 
     function openInFileManager(mountpoint) {
